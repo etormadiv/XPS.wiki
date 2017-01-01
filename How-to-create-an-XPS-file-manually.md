@@ -17,3 +17,7 @@ Example:
 `FixedDocumentSequence` this is the root element of the `FixedDocSec.fdseq` file, and must have at least one inner `DocumentReference` element.
 ##DocumentReference
 `DocumentReference` is an empty XML element contained within `FixedDocumentSequence` element. `DocumentReference` must have an attribute called `Source`, the value of `Source` attribute must be a relative URI that is pointing to FixedDoc file.
+
+Example:
+
+     <DocumentReference Source="/Documents/1/FixedDoc.fdoc"/>
